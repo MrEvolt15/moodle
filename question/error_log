@@ -1,0 +1,14 @@
+[02-Jul-2026 02:45:28 America/Bogota] Default exception handler: Lo sentimos, pero Usted actualmente no tiene permisos para hacer eso (access question edit tab questions) Debug: 
+Error code: nopermissions
+* line 219 of /question/classes/local/bank/question_edit_contexts.php: core\exception\moodle_exception thrown
+* line 289 of /question/editlib.php: call to core_question\local\bank\question_edit_contexts->require_one_edit_tab_cap()
+* line 164 of /question/editlib.php: call to question_build_edit_resources()
+* line 34 of /question/edit.php: call to question_edit_setup()
+
+[02-Jul-2026 02:45:32 America/Bogota] Default exception handler: Lo sentimos, pero Usted actualmente no tiene permisos para hacer eso (access question edit tab questions) Debug: 
+Error code: nopermissions
+* line 219 of /question/classes/local/bank/question_edit_contexts.php: core\exception\moodle_exception thrown
+* line 289 of /question/editlib.php: call to core_question\local\bank\question_edit_contexts->require_one_edit_tab_cap()
+* line 164 of /question/editlib.php: call to question_build_edit_resources()
+* line 34 of /question/edit.php: call to question_edit_setup()
+

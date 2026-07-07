@@ -1,0 +1,15 @@
+[06-Jul-2026 14:17:12 America/Bogota] Default exception handler: El nombre de usuario dado contiene caracteres inválidos Debug: 
+Error code: invalidusername
+* line 64 of /user/lib.php: core\exception\moodle_exception thrown
+* line 207 of /user/editadvanced.php: call to user_create_user()
+
+[06-Jul-2026 14:18:04 America/Bogota] Default exception handler: El nombre de usuario dado contiene caracteres inválidos Debug: 
+Error code: invalidusername
+* line 64 of /user/lib.php: core\exception\moodle_exception thrown
+* line 207 of /user/editadvanced.php: call to user_create_user()
+
+[06-Jul-2026 14:18:54 America/Bogota] Default exception handler: El nombre de usuario dado contiene caracteres inválidos Debug: 
+Error code: invalidusername
+* line 64 of /user/lib.php: core\exception\moodle_exception thrown
+* line 207 of /user/editadvanced.php: call to user_create_user()
+

@@ -1,0 +1,12 @@
+[02-Jul-2026 02:45:39 America/Bogota] Default exception handler: Lo sentimos, pero Usted actualmente no tiene permisos para hacer eso (Asignar roles a los usuarios) Debug: 
+Error code: nopermissions
+* line 875 of /lib/accesslib.php: core\exception\required_capability_exception thrown
+* line 55 of /admin/roles/assign.php: call to require_capability()
+
+[02-Jul-2026 02:45:40 America/Bogota] Default exception handler: Un parámetro necesario (roleid) faltaba Debug: 
+Error code: missingparam
+* line 574 of /lib/classes/param.php: core\exception\moodle_exception thrown
+* line 452 of /lib/classes/param.php: call to core\param->get_request_parameter()
+* line 646 of /lib/moodlelib.php: call to core\param->required_param()
+* line 28 of /admin/roles/override.php: call to required_param()
+

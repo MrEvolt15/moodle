@@ -1,0 +1,22 @@
+<?php
+$string['pluginname'] = 'Restricción por fecha relativa';
+$string['title'] = 'Fecha relativa';
+$string['description'] = 'Prevenir el acceso hasta que se alcance un tiempo relativo antes o después de una fecha del curso o del usuario.';
+$string['dateenrol'] = 'después de la fecha de matriculación al curso';
+$string['datestart'] = 'después de la fecha de inicio del curso';
+$string['dateend'] = 'antes de la fecha de fin del curso';
+$string['dateendafter'] = 'después de la fecha de fin del curso';
+$string['dateendenrol'] = 'después de la fecha de fin de la matrícula';
+$string['datecompletion'] = 'después de completar una actividad';
+$string['datestartbefore'] = 'antes de la fecha de inicio del curso';
+$string['day'] = 'día';
+$string['days'] = 'días';
+$string['week'] = 'semana';
+$string['weeks'] = 'semanas';
+$string['hour'] = 'hora';
+$string['hours'] = 'horas';
+$string['minute'] = 'minuto';
+$string['minutes'] = 'minutos';
+$string['from'] = 'Disponible desde {$a->rnumber}';
+$string['until'] = 'Disponible hasta {$a->rnumber}';
+$string['noenddate'] = 'Este curso no tiene fecha de finalización';

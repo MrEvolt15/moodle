@@ -1,0 +1,27 @@
+<?php
+$string['after'] = ' after ';
+$string['before'] = ' before ';
+$string['datecompletion'] = 'after COMPLE>TION of AKTIVITY';
+$string['dateend'] = 'before course end date';
+$string['dateendafter'] = 'after course end date';
+$string['dateendenrol'] = 'after enrolment method end date';
+$string['dateenrol'] = 'after user enrolment date'; // Esta es la que modificamos
+$string['datestart'] = 'after course start date';
+$string['datestartbefore'] = 'before course start date';
+$string['day'] = 'day';
+$string['days'] = 'days';
+$string['description'] = 'Prevent access until a relative time is reached before/after a course or user date.';
+$string['from'] = 'From {$a->rnumber}';
+$string['hour'] = 'hour';
+$string['hours'] = 'hours';
+$string['minute'] = 'minute';
+$string['minutes'] = 'minutes';
+$string['missing'] = '(missing)';
+$string['month'] = 'month';
+$string['months'] = 'months';
+$string['noenddate'] = 'This course has no end date';
+$string['pluginname'] = 'Restriction by relative date';
+$string['title'] = 'Relative date';
+$string['until'] = 'Until {$a->rnumber}';
+$string['week'] = 'week';
+$string['weeks'] = 'weeks';

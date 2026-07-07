@@ -1,0 +1,239 @@
+[02-Jul-2026 02:45:31 America/Bogota] Default exception handler: No se puede encontrar registro de datos en la tabla external_functions de la base de datos. Debug: SELECT * FROM {external_functions} WHERE name = ?
+[array (
+  0 => 'core_question_get_question_categories',
+)]
+Error code: invalidrecord
+* line 1662 of /lib/dml/moodle_database.php: dml_missing_record_exception thrown
+* line 1638 of /lib/dml/moodle_database.php: call to moodle_database->get_record_select()
+* line 56 of /lib/external/classes/external_api.php: call to moodle_database->get_record()
+* line 186 of /lib/external/classes/external_api.php: call to core_external\external_api::external_function_info()
+* line 83 of /lib/ajax/service.php: call to core_external\external_api::call_external_function()
+
+[02-Jul-2026 10:02:02 America/Bogota] Debugging: Invalid get_string() identifier: 'replaceselectionbutton_tooltip' or component 'tiny_ai'. Perhaps you are missing $string['replaceselectionbutton_tooltip'] = ''; in /home/amarawas/public_html/academia.awlaec.com/lib/editor/tiny/plugins/ai/lang/en/tiny_ai.php? in 
+* line 355 of /lib/classes/string_manager_standard.php: call to debugging()
+* line 108 of /lib/external/externallib.php: call to core_string_manager_standard->get_string()
+* line ? of unknownfile: call to core_external::get_string()
+* line 253 of /lib/external/classes/external_api.php: call to call_user_func_array()
+* line 83 of /lib/ajax/service.php: call to core_external\external_api::call_external_function()
+* line 33 of /lib/ajax/service-nologin.php: call to require_once()
+
+[03-Jul-2026 12:44:52 America/Bogota] Debugging: Invalid get_string() identifier: 'replaceselectionbutton_tooltip' or component 'tiny_ai'. Perhaps you are missing $string['replaceselectionbutton_tooltip'] = ''; in /home/amarawas/public_html/academia.awlaec.com/lib/editor/tiny/plugins/ai/lang/en/tiny_ai.php? in 
+* line 355 of /lib/classes/string_manager_standard.php: call to debugging()
+* line 108 of /lib/external/externallib.php: call to core_string_manager_standard->get_string()
+* line ? of unknownfile: call to core_external::get_string()
+* line 253 of /lib/external/classes/external_api.php: call to call_user_func_array()
+* line 83 of /lib/ajax/service.php: call to core_external\external_api::call_external_function()
+* line 33 of /lib/ajax/service-nologin.php: call to require_once()
+
+[03-Jul-2026 14:30:29 America/Bogota] instantiating backup controller 44bdaf7fca8f7bfec3a9de3b2583910c
+[03-Jul-2026 14:30:29 America/Bogota] setting controller status to 100
+[03-Jul-2026 14:30:29 America/Bogota] loading controller plan
+[03-Jul-2026 14:30:29 America/Bogota] setting controller status to 300
+[03-Jul-2026 14:30:29 America/Bogota] applying plan defaults
+[03-Jul-2026 14:30:29 America/Bogota] setting controller status to 400
+[03-Jul-2026 14:30:29 America/Bogota] setting file inclusion to 
+[03-Jul-2026 14:30:29 America/Bogota] checking plan security
+[03-Jul-2026 14:30:29 America/Bogota] setting controller status to 700
+[03-Jul-2026 14:30:29 America/Bogota] saving controller to db
+[03-Jul-2026 14:30:29 America/Bogota] calculating controller checksum 5e56fe47b7d2b90a7845f1ff046f8a55
+[03-Jul-2026 14:30:29 America/Bogota] loading controller from db
+[03-Jul-2026 14:30:29 America/Bogota] setting controller status to 800
+[03-Jul-2026 14:30:29 America/Bogota] saving controller to db
+[03-Jul-2026 14:30:29 America/Bogota] calculating controller checksum 99af6849e5c2c2420da36b2385358159
+[03-Jul-2026 14:30:29 America/Bogota] loading controller from db
+[03-Jul-2026 14:30:29 America/Bogota] setting controller status to 1000
+[03-Jul-2026 14:30:29 America/Bogota] saving controller to db
+[03-Jul-2026 14:30:29 America/Bogota] instantiating restore controller 10da5933418ae5e95a0236c3837d914f
+[03-Jul-2026 14:30:29 America/Bogota] setting controller status to 100
+[03-Jul-2026 14:30:29 America/Bogota] loading backup info
+[03-Jul-2026 14:30:29 America/Bogota] loading controller plan
+[03-Jul-2026 14:30:29 America/Bogota] setting controller status to 300
+[03-Jul-2026 14:30:29 America/Bogota] applying restore defaults
+[03-Jul-2026 14:30:29 America/Bogota] Unknown setting: questionbank
+[03-Jul-2026 14:30:29 America/Bogota] Unknown setting: overwrite_conf
+[03-Jul-2026 14:30:29 America/Bogota] Unknown setting: course_fullname
+[03-Jul-2026 14:30:29 America/Bogota] Unknown setting: course_shortname
+[03-Jul-2026 14:30:29 America/Bogota] Unknown setting: course_startdate
+[03-Jul-2026 14:30:29 America/Bogota] Unknown setting: questionbank
+[03-Jul-2026 14:30:29 America/Bogota] setting controller status to 400
+[03-Jul-2026 14:30:29 America/Bogota] checking plan security
+[03-Jul-2026 14:30:29 America/Bogota] setting controller status to 600
+[03-Jul-2026 14:30:29 America/Bogota] saving controller to db
+[03-Jul-2026 14:30:29 America/Bogota] calculating controller checksum 7f6bffe44e0ac25a96dfcc8fb9927c9e
+[03-Jul-2026 14:30:29 America/Bogota] loading controller from db
+[03-Jul-2026 14:30:29 America/Bogota] setting controller status to 700
+[03-Jul-2026 14:30:29 America/Bogota] saving controller to db
+[03-Jul-2026 14:30:29 America/Bogota] calculating controller checksum 84c2e4fe0bea84a20069a30bf52c23a7
+[03-Jul-2026 14:30:29 America/Bogota] loading controller from db
+[03-Jul-2026 14:30:29 America/Bogota] setting controller status to 800
+[03-Jul-2026 14:30:29 America/Bogota] saving controller to db
+[03-Jul-2026 14:30:29 America/Bogota] calculating controller checksum 9d8b57fbe0775e5509bc98dd9d7a948c
+[03-Jul-2026 14:30:29 America/Bogota] loading controller from db
+[03-Jul-2026 14:30:29 America/Bogota] processing file aliases queue. 0 entries.
+[03-Jul-2026 14:30:29 America/Bogota] setting controller status to 1000
+[03-Jul-2026 14:30:29 America/Bogota] saving controller to db
+[03-Jul-2026 14:30:52 America/Bogota] instantiating backup controller 6d5626d1636abcdbe92568083f122995
+[03-Jul-2026 14:30:52 America/Bogota] setting controller status to 100
+[03-Jul-2026 14:30:52 America/Bogota] loading controller plan
+[03-Jul-2026 14:30:52 America/Bogota] setting controller status to 300
+[03-Jul-2026 14:30:52 America/Bogota] applying plan defaults
+[03-Jul-2026 14:30:52 America/Bogota] setting controller status to 400
+[03-Jul-2026 14:30:52 America/Bogota] setting file inclusion to 
+[03-Jul-2026 14:30:52 America/Bogota] checking plan security
+[03-Jul-2026 14:30:52 America/Bogota] setting controller status to 700
+[03-Jul-2026 14:30:52 America/Bogota] saving controller to db
+[03-Jul-2026 14:30:52 America/Bogota] calculating controller checksum 170a2fd3b398e86846acd4cac6cb2372
+[03-Jul-2026 14:30:52 America/Bogota] loading controller from db
+[03-Jul-2026 14:30:52 America/Bogota] setting controller status to 800
+[03-Jul-2026 14:30:52 America/Bogota] saving controller to db
+[03-Jul-2026 14:30:52 America/Bogota] calculating controller checksum ad4e845e8cd7e1560b405aeb7b219893
+[03-Jul-2026 14:30:52 America/Bogota] loading controller from db
+[03-Jul-2026 14:30:52 America/Bogota] setting controller status to 1000
+[03-Jul-2026 14:30:52 America/Bogota] saving controller to db
+[03-Jul-2026 14:30:52 America/Bogota] instantiating restore controller 19abd76d9c26d47a2f0d823d1a8eb615
+[03-Jul-2026 14:30:52 America/Bogota] setting controller status to 100
+[03-Jul-2026 14:30:52 America/Bogota] loading backup info
+[03-Jul-2026 14:30:52 America/Bogota] loading controller plan
+[03-Jul-2026 14:30:52 America/Bogota] setting controller status to 300
+[03-Jul-2026 14:30:52 America/Bogota] applying restore defaults
+[03-Jul-2026 14:30:52 America/Bogota] Unknown setting: questionbank
+[03-Jul-2026 14:30:52 America/Bogota] Unknown setting: overwrite_conf
+[03-Jul-2026 14:30:52 America/Bogota] Unknown setting: course_fullname
+[03-Jul-2026 14:30:52 America/Bogota] Unknown setting: course_shortname
+[03-Jul-2026 14:30:52 America/Bogota] Unknown setting: course_startdate
+[03-Jul-2026 14:30:52 America/Bogota] Unknown setting: questionbank
+[03-Jul-2026 14:30:52 America/Bogota] setting controller status to 400
+[03-Jul-2026 14:30:52 America/Bogota] checking plan security
+[03-Jul-2026 14:30:52 America/Bogota] setting controller status to 600
+[03-Jul-2026 14:30:52 America/Bogota] saving controller to db
+[03-Jul-2026 14:30:52 America/Bogota] calculating controller checksum fea1fd4aec0d36cefe1dc25eb97a1090
+[03-Jul-2026 14:30:52 America/Bogota] loading controller from db
+[03-Jul-2026 14:30:52 America/Bogota] setting controller status to 700
+[03-Jul-2026 14:30:52 America/Bogota] saving controller to db
+[03-Jul-2026 14:30:52 America/Bogota] calculating controller checksum b38587480756e8eb57cb88c85914cbf2
+[03-Jul-2026 14:30:52 America/Bogota] loading controller from db
+[03-Jul-2026 14:30:52 America/Bogota] setting controller status to 800
+[03-Jul-2026 14:30:52 America/Bogota] saving controller to db
+[03-Jul-2026 14:30:52 America/Bogota] calculating controller checksum 6955c0fa9904c91745574bc85fc44599
+[03-Jul-2026 14:30:52 America/Bogota] loading controller from db
+[03-Jul-2026 14:30:52 America/Bogota] processing file aliases queue. 0 entries.
+[03-Jul-2026 14:30:52 America/Bogota] setting controller status to 1000
+[03-Jul-2026 14:30:52 America/Bogota] saving controller to db
+[03-Jul-2026 15:14:02 America/Bogota] instantiating backup controller 0eb40242d6a06124206457a867429780
+[03-Jul-2026 15:14:02 America/Bogota] setting controller status to 100
+[03-Jul-2026 15:14:02 America/Bogota] loading controller plan
+[03-Jul-2026 15:14:02 America/Bogota] setting controller status to 300
+[03-Jul-2026 15:14:02 America/Bogota] applying plan defaults
+[03-Jul-2026 15:14:02 America/Bogota] setting controller status to 400
+[03-Jul-2026 15:14:02 America/Bogota] setting file inclusion to 
+[03-Jul-2026 15:14:02 America/Bogota] checking plan security
+[03-Jul-2026 15:14:02 America/Bogota] setting controller status to 700
+[03-Jul-2026 15:14:02 America/Bogota] saving controller to db
+[03-Jul-2026 15:14:02 America/Bogota] calculating controller checksum 935aca1cbb72ee7c01f88f64ed97f77e
+[03-Jul-2026 15:14:02 America/Bogota] loading controller from db
+[03-Jul-2026 15:14:02 America/Bogota] setting controller status to 800
+[03-Jul-2026 15:14:02 America/Bogota] saving controller to db
+[03-Jul-2026 15:14:02 America/Bogota] calculating controller checksum c3cfc11b8254f38f454bd60d351ab3b3
+[03-Jul-2026 15:14:02 America/Bogota] loading controller from db
+[03-Jul-2026 15:14:03 America/Bogota] setting controller status to 1000
+[03-Jul-2026 15:14:03 America/Bogota] saving controller to db
+[03-Jul-2026 15:14:03 America/Bogota] instantiating restore controller d323cc4954cf756bf8067d417029b8b5
+[03-Jul-2026 15:14:03 America/Bogota] setting controller status to 100
+[03-Jul-2026 15:14:03 America/Bogota] loading backup info
+[03-Jul-2026 15:14:03 America/Bogota] loading controller plan
+[03-Jul-2026 15:14:03 America/Bogota] setting controller status to 300
+[03-Jul-2026 15:14:03 America/Bogota] applying restore defaults
+[03-Jul-2026 15:14:03 America/Bogota] Unknown setting: questionbank
+[03-Jul-2026 15:14:03 America/Bogota] Unknown setting: overwrite_conf
+[03-Jul-2026 15:14:03 America/Bogota] Unknown setting: course_fullname
+[03-Jul-2026 15:14:03 America/Bogota] Unknown setting: course_shortname
+[03-Jul-2026 15:14:03 America/Bogota] Unknown setting: course_startdate
+[03-Jul-2026 15:14:03 America/Bogota] Unknown setting: questionbank
+[03-Jul-2026 15:14:03 America/Bogota] setting controller status to 400
+[03-Jul-2026 15:14:03 America/Bogota] checking plan security
+[03-Jul-2026 15:14:03 America/Bogota] setting controller status to 600
+[03-Jul-2026 15:14:03 America/Bogota] saving controller to db
+[03-Jul-2026 15:14:03 America/Bogota] calculating controller checksum dca79ae21293acf4c698928f8d4592ee
+[03-Jul-2026 15:14:03 America/Bogota] loading controller from db
+[03-Jul-2026 15:14:03 America/Bogota] setting controller status to 700
+[03-Jul-2026 15:14:03 America/Bogota] saving controller to db
+[03-Jul-2026 15:14:03 America/Bogota] calculating controller checksum 027717e5bcec7d97f19fb1d918368c25
+[03-Jul-2026 15:14:03 America/Bogota] loading controller from db
+[03-Jul-2026 15:14:03 America/Bogota] setting controller status to 800
+[03-Jul-2026 15:14:03 America/Bogota] saving controller to db
+[03-Jul-2026 15:14:03 America/Bogota] calculating controller checksum f3a8a9f09604cda6d05875e01935ccf0
+[03-Jul-2026 15:14:03 America/Bogota] loading controller from db
+[03-Jul-2026 15:14:03 America/Bogota] processing file aliases queue. 0 entries.
+[03-Jul-2026 15:14:03 America/Bogota] setting controller status to 1000
+[03-Jul-2026 15:14:03 America/Bogota] saving controller to db
+[03-Jul-2026 15:14:17 America/Bogota] instantiating backup controller ab461a4a0ede75d9ecf62e34701ebfff
+[03-Jul-2026 15:14:17 America/Bogota] setting controller status to 100
+[03-Jul-2026 15:14:17 America/Bogota] loading controller plan
+[03-Jul-2026 15:14:17 America/Bogota] setting controller status to 300
+[03-Jul-2026 15:14:17 America/Bogota] applying plan defaults
+[03-Jul-2026 15:14:17 America/Bogota] setting controller status to 400
+[03-Jul-2026 15:14:17 America/Bogota] setting file inclusion to 
+[03-Jul-2026 15:14:17 America/Bogota] checking plan security
+[03-Jul-2026 15:14:17 America/Bogota] setting controller status to 700
+[03-Jul-2026 15:14:17 America/Bogota] saving controller to db
+[03-Jul-2026 15:14:17 America/Bogota] calculating controller checksum 40ed5d85bcfa9d3947fb47012790fdd5
+[03-Jul-2026 15:14:17 America/Bogota] loading controller from db
+[03-Jul-2026 15:14:17 America/Bogota] setting controller status to 800
+[03-Jul-2026 15:14:17 America/Bogota] saving controller to db
+[03-Jul-2026 15:14:17 America/Bogota] calculating controller checksum c0d4baee1de817b94f63ff9530698cfa
+[03-Jul-2026 15:14:17 America/Bogota] loading controller from db
+[03-Jul-2026 15:14:17 America/Bogota] setting controller status to 1000
+[03-Jul-2026 15:14:17 America/Bogota] saving controller to db
+[03-Jul-2026 15:14:17 America/Bogota] instantiating restore controller df629b4ff74d697fca7e17b517b15427
+[03-Jul-2026 15:14:17 America/Bogota] setting controller status to 100
+[03-Jul-2026 15:14:17 America/Bogota] loading backup info
+[03-Jul-2026 15:14:17 America/Bogota] loading controller plan
+[03-Jul-2026 15:14:17 America/Bogota] setting controller status to 300
+[03-Jul-2026 15:14:17 America/Bogota] applying restore defaults
+[03-Jul-2026 15:14:17 America/Bogota] Unknown setting: questionbank
+[03-Jul-2026 15:14:17 America/Bogota] Unknown setting: overwrite_conf
+[03-Jul-2026 15:14:17 America/Bogota] Unknown setting: course_fullname
+[03-Jul-2026 15:14:17 America/Bogota] Unknown setting: course_shortname
+[03-Jul-2026 15:14:17 America/Bogota] Unknown setting: course_startdate
+[03-Jul-2026 15:14:17 America/Bogota] Unknown setting: questionbank
+[03-Jul-2026 15:14:17 America/Bogota] setting controller status to 400
+[03-Jul-2026 15:14:17 America/Bogota] checking plan security
+[03-Jul-2026 15:14:17 America/Bogota] setting controller status to 600
+[03-Jul-2026 15:14:17 America/Bogota] saving controller to db
+[03-Jul-2026 15:14:17 America/Bogota] calculating controller checksum 4d801089a1cdc64b1e92914e0327e473
+[03-Jul-2026 15:14:17 America/Bogota] loading controller from db
+[03-Jul-2026 15:14:17 America/Bogota] setting controller status to 700
+[03-Jul-2026 15:14:17 America/Bogota] saving controller to db
+[03-Jul-2026 15:14:17 America/Bogota] calculating controller checksum b0cc075cf777df997dbda4ac419c485b
+[03-Jul-2026 15:14:17 America/Bogota] loading controller from db
+[03-Jul-2026 15:14:17 America/Bogota] setting controller status to 800
+[03-Jul-2026 15:14:17 America/Bogota] saving controller to db
+[03-Jul-2026 15:14:17 America/Bogota] calculating controller checksum 07dbfd524374a28d558fffa290e35aec
+[03-Jul-2026 15:14:17 America/Bogota] loading controller from db
+[03-Jul-2026 15:14:17 America/Bogota] processing file aliases queue. 0 entries.
+[03-Jul-2026 15:14:17 America/Bogota] setting controller status to 1000
+[03-Jul-2026 15:14:17 America/Bogota] saving controller to db
+[03-Jul-2026 16:31:36 America/Bogota] Debugging: Invalid get_string() identifier: 'replaceselectionbutton_tooltip' or component 'tiny_ai'. Perhaps you are missing $string['replaceselectionbutton_tooltip'] = ''; in /home/amarawas/public_html/academia.awlaec.com/lib/editor/tiny/plugins/ai/lang/en/tiny_ai.php? in 
+* line 355 of /lib/classes/string_manager_standard.php: call to debugging()
+* line 108 of /lib/external/externallib.php: call to core_string_manager_standard->get_string()
+* line ? of unknownfile: call to core_external::get_string()
+* line 253 of /lib/external/classes/external_api.php: call to call_user_func_array()
+* line 83 of /lib/ajax/service.php: call to core_external\external_api::call_external_function()
+* line 33 of /lib/ajax/service-nologin.php: call to require_once()
+
+[04-Jul-2026 18:18:11 America/Bogota] Debugging: Invalid get_string() identifier: 'replaceselectionbutton_tooltip' or component 'tiny_ai'. Perhaps you are missing $string['replaceselectionbutton_tooltip'] = ''; in /home/amarawas/public_html/academia.awlaec.com/lib/editor/tiny/plugins/ai/lang/en/tiny_ai.php? in 
+* line 355 of /lib/classes/string_manager_standard.php: call to debugging()
+* line 108 of /lib/external/externallib.php: call to core_string_manager_standard->get_string()
+* line ? of unknownfile: call to core_external::get_string()
+* line 253 of /lib/external/classes/external_api.php: call to call_user_func_array()
+* line 83 of /lib/ajax/service.php: call to core_external\external_api::call_external_function()
+* line 33 of /lib/ajax/service-nologin.php: call to require_once()
+
+[06-Jul-2026 08:56:59 America/Bogota] Debugging: Invalid get_string() identifier: 'replaceselectionbutton_tooltip' or component 'tiny_ai'. Perhaps you are missing $string['replaceselectionbutton_tooltip'] = ''; in /home/amarawas/public_html/academia.awlaec.com/lib/editor/tiny/plugins/ai/lang/en/tiny_ai.php? in 
+* line 355 of /lib/classes/string_manager_standard.php: call to debugging()
+* line 108 of /lib/external/externallib.php: call to core_string_manager_standard->get_string()
+* line ? of unknownfile: call to core_external::get_string()
+* line 253 of /lib/external/classes/external_api.php: call to call_user_func_array()
+* line 83 of /lib/ajax/service.php: call to core_external\external_api::call_external_function()
+* line 33 of /lib/ajax/service-nologin.php: call to require_once()
+

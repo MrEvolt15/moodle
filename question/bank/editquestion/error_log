@@ -1,0 +1,10 @@
+[02-Jul-2026 02:45:29 America/Bogota] Default exception handler: Lo sentimos, pero Usted actualmente no tiene permisos para hacer eso (Agregar nuevas preguntas) Debug: 
+Error code: nopermissions
+* line 875 of /lib/accesslib.php: core\exception\required_capability_exception thrown
+* line 65 of /question/bank/editquestion/addquestion.php: call to require_capability()
+
+[02-Jul-2026 02:45:32 America/Bogota] Default exception handler: Lo sentimos, pero Usted actualmente no tiene permisos para hacer eso (Agregar nuevas preguntas) Debug: 
+Error code: nopermissions
+* line 875 of /lib/accesslib.php: core\exception\required_capability_exception thrown
+* line 192 of /question/bank/editquestion/question.php: call to require_capability()
+

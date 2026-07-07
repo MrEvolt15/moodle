@@ -1,0 +1,50 @@
+[02-Jul-2026 19:19:52 America/Bogota] Default exception handler: Sorry, the requested file could not be found Debug: 
+Error code: filenotfound
+* line 2165 of /lib/filelib.php: core\exception\moodle_exception thrown
+* line 4973 of /lib/filelib.php: call to send_file_not_found()
+* line 50 of /pluginfile.php: call to file_pluginfile()
+
+[02-Jul-2026 20:05:41 America/Bogota] Default exception handler: Sorry, the requested file could not be found Debug: 
+Error code: filenotfound
+* line 2165 of /lib/filelib.php: core\exception\moodle_exception thrown
+* line 4973 of /lib/filelib.php: call to send_file_not_found()
+* line 50 of /pluginfile.php: call to file_pluginfile()
+
+[04-Jul-2026 01:56:02 America/Bogota] Default exception handler: Sorry, the requested file could not be found Debug: 
+Error code: filenotfound
+* line 2165 of /lib/filelib.php: core\exception\moodle_exception thrown
+* line 4973 of /lib/filelib.php: call to send_file_not_found()
+* line 50 of /pluginfile.php: call to file_pluginfile()
+
+[04-Jul-2026 03:56:40 America/Bogota] Default exception handler: Sorry, the requested file could not be found Debug: 
+Error code: filenotfound
+* line 2165 of /lib/filelib.php: core\exception\moodle_exception thrown
+* line 4973 of /lib/filelib.php: call to send_file_not_found()
+* line 50 of /pluginfile.php: call to file_pluginfile()
+
+[04-Jul-2026 15:24:40 America/Bogota] Default exception handler: Sorry, the requested file could not be found Debug: 
+Error code: filenotfound
+* line 2165 of /lib/filelib.php: core\exception\moodle_exception thrown
+* line 4973 of /lib/filelib.php: call to send_file_not_found()
+* line 50 of /pluginfile.php: call to file_pluginfile()
+
+[04-Jul-2026 15:45:41 America/Bogota] Default exception handler: Sorry, the requested file could not be found Debug: 
+Error code: filenotfound
+* line 2165 of /lib/filelib.php: core\exception\moodle_exception thrown
+* line 4973 of /lib/filelib.php: call to send_file_not_found()
+* line 50 of /pluginfile.php: call to file_pluginfile()
+
+[04-Jul-2026 17:14:11 America/Bogota] Default exception handler: Sorry, the requested file could not be found Debug: 
+Error code: filenotfound
+* line 2165 of /lib/filelib.php: core\exception\moodle_exception thrown
+* line 4973 of /lib/filelib.php: call to send_file_not_found()
+* line 50 of /pluginfile.php: call to file_pluginfile()
+
+[06-Jul-2026 08:52:22 America/Bogota] Default exception handler: No hay argumentos válidos suministrados o la configuración del servidor es incorrecta Debug: 
+Error code: invalidargorconf
+* line 44 of /file.php: core\exception\moodle_exception thrown
+
+[06-Jul-2026 08:52:22 America/Bogota] Default exception handler: No hay argumentos válidos suministrados o la configuración del servidor es incorrecta Debug: 
+Error code: invalidargorconf
+* line 44 of /file.php: core\exception\moodle_exception thrown
+

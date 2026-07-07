@@ -1,0 +1,2630 @@
+[01-Jul-2026 19:33:58 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[01-Jul-2026 19:43:41 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[01-Jul-2026 19:53:05 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[01-Jul-2026 20:03:33 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[01-Jul-2026 20:14:50 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[01-Jul-2026 20:24:03 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[01-Jul-2026 21:04:07 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[01-Jul-2026 21:12:29 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[01-Jul-2026 21:34:07 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[01-Jul-2026 21:54:13 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[01-Jul-2026 22:02:57 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[01-Jul-2026 22:23:19 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[01-Jul-2026 22:33:54 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[01-Jul-2026 22:43:16 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[01-Jul-2026 22:53:53 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[01-Jul-2026 23:04:07 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[01-Jul-2026 23:23:05 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[01-Jul-2026 23:34:09 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[01-Jul-2026 23:42:58 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[01-Jul-2026 23:52:54 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 00:04:00 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 00:12:13 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 00:24:12 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 00:33:41 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 00:42:46 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 00:52:49 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 01:04:21 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 01:23:22 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 01:33:06 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 01:42:40 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 03:16:05 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 03:26:16 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 03:34:32 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 03:44:49 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 03:56:25 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 04:06:03 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 04:15:49 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 04:25:55 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 04:35:05 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 04:45:45 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 04:55:43 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 05:07:10 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 05:16:32 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 05:26:30 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 05:35:50 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 05:45:58 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 05:54:50 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 06:04:45 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 06:15:23 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 06:35:00 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 06:44:53 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 07:05:46 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 07:16:03 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 07:25:03 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 07:33:14 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 07:45:34 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 07:55:50 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 08:05:04 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 08:15:53 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 08:24:50 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 08:36:09 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 08:45:04 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 08:55:57 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 09:05:49 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 09:15:51 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 09:26:21 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 09:36:49 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 09:45:41 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 09:56:07 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 10:05:26 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 10:16:08 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 10:46:06 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 10:56:07 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 11:16:03 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 11:26:31 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 11:39:01 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 11:48:43 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 12:00:12 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 12:07:18 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 12:17:18 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 12:43:29 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 12:58:31 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 13:09:40 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 13:17:46 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 13:30:54 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 13:50:41 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 14:00:35 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 14:06:22 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 14:18:41 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 14:32:44 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 14:38:00 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 14:49:00 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 15:00:30 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 15:11:49 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 15:18:21 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 15:28:11 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 18:51:31 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 19:32:07 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 19:40:44 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 19:49:16 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 19:59:30 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 20:18:19 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 20:26:47 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 20:39:17 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 20:47:46 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 20:57:32 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 21:06:45 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 21:19:01 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 21:27:15 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 21:40:33 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 21:48:16 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 21:58:55 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 22:06:10 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 22:18:32 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 22:38:00 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 22:48:01 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 22:56:26 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 23:05:57 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 23:18:02 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 23:27:50 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 23:37:20 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 23:48:06 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[02-Jul-2026 23:55:31 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 00:05:24 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 00:16:41 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 00:25:54 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 00:35:42 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 00:47:27 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 00:55:37 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 01:05:59 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 01:16:55 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 01:27:04 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 01:35:27 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 01:45:28 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 01:57:14 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 02:06:36 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 02:26:43 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 02:35:38 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 02:45:08 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 02:56:52 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 03:07:15 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 03:17:06 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 03:34:30 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 03:46:54 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 04:15:01 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 04:25:45 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 04:36:38 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 04:45:20 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 04:55:09 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 05:06:01 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 05:14:58 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 05:25:58 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 05:37:06 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 05:46:22 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 05:55:57 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 06:04:48 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 06:14:14 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 06:27:04 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 06:37:15 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 06:45:07 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 06:56:05 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 07:05:10 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 07:15:48 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 07:25:16 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 07:35:49 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 07:45:11 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 07:55:40 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 08:06:20 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 08:16:28 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 08:25:27 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 08:33:14 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 08:47:13 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 08:55:17 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 09:06:51 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 09:17:22 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 09:26:34 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 09:35:27 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 09:45:17 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 09:56:33 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 10:07:11 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 10:26:25 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 10:36:09 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 10:44:52 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 10:57:14 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 11:06:54 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 11:16:59 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 11:28:46 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 11:38:33 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 11:46:59 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 11:58:55 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 12:06:32 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 12:21:45 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 12:28:08 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 12:40:22 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 12:49:48 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 13:01:08 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 13:09:26 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 13:32:30 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 14:19:47 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 14:28:16 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 14:38:34 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 15:01:16 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 15:11:27 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 16:17:50 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 16:46:37 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 16:47:53 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 17:24:54 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 17:42:47 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 17:49:41 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 18:01:26 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 18:10:55 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 18:18:30 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 18:31:40 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 18:38:13 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 18:49:52 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 18:58:42 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 19:21:42 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 19:30:10 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 19:40:02 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 19:49:04 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 19:58:03 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 20:08:42 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 20:18:35 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 20:36:43 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 20:46:18 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 20:57:31 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 21:08:39 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 21:16:20 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 21:28:01 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 21:40:23 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 21:52:49 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 21:58:49 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 22:08:10 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 22:26:49 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 22:38:51 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[03-Jul-2026 22:45:02 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 02:06:59 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 03:26:41 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 03:36:13 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 03:45:37 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 04:07:37 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 04:26:51 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 04:38:41 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 05:26:30 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 05:36:39 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 05:42:58 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 05:56:53 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 06:05:41 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 06:14:57 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 06:25:23 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 06:36:13 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 06:47:44 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 07:06:47 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 07:16:52 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 07:26:39 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 07:35:57 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 07:45:38 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 07:57:28 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 08:06:48 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 08:16:31 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 08:26:08 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 08:34:50 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 08:45:40 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 08:56:16 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 09:05:26 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 09:16:16 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 09:26:43 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 09:36:15 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 09:45:41 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 09:56:24 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 10:05:57 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 10:15:24 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 10:24:47 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 10:35:16 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 10:57:27 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 11:06:00 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 11:15:16 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 11:26:27 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 11:34:40 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 11:43:36 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 11:55:36 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 12:05:52 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 12:14:56 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 12:26:00 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 12:36:18 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 12:48:43 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 13:36:02 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 13:46:43 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 13:55:19 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 15:13:01 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 16:35:33 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 16:42:32 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 17:04:49 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 17:45:02 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 17:55:20 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 18:04:39 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 18:33:53 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 18:44:38 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 18:56:35 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 19:06:43 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 19:16:39 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 19:33:18 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 19:43:45 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 19:53:32 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 20:03:40 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 20:12:47 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 20:35:25 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 20:45:05 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 20:53:32 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 21:03:11 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 21:15:03 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 21:24:03 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 21:34:49 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 21:45:56 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 21:54:00 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 22:04:34 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 22:14:27 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 22:33:33 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 22:44:26 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 22:55:17 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 23:04:50 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 23:13:00 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 23:24:42 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 23:33:53 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 23:44:03 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[04-Jul-2026 23:54:24 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 00:14:14 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 00:25:12 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 00:35:32 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 00:43:40 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 00:50:31 America/Bogota] Default exception handler: Probablemente su sesión haya expirado. Por favor, compruebe si mantiene la conexión o vaya a la pantalla anterior y recargue la página. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 00:54:35 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 01:04:25 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 01:15:46 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 01:23:30 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 01:34:47 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 01:43:32 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 01:53:49 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 02:04:47 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 02:14:49 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 02:25:40 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 02:35:22 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 02:43:10 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 02:54:23 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 03:04:35 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 03:14:29 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 03:23:22 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 03:34:20 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 03:44:48 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 03:54:42 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 04:04:28 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 04:14:43 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 04:24:37 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 04:33:35 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 04:43:57 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 04:54:29 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 05:04:34 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 05:14:13 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 05:25:09 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 05:35:01 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 05:43:10 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 06:03:28 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 06:12:23 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 06:23:54 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 06:34:15 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 06:44:48 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 06:54:06 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 07:04:44 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 07:14:12 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 07:23:55 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 07:33:18 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 09:07:36 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 09:17:45 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 09:28:27 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 09:38:49 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 09:48:30 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 09:57:42 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 10:09:05 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 10:17:40 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 10:28:29 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 10:38:09 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 10:48:31 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 10:58:50 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 11:07:58 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 11:20:05 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 11:29:51 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 11:37:33 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 11:48:54 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 11:58:58 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 12:09:30 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 12:18:00 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 12:29:04 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 12:37:56 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 12:49:14 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 13:00:07 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 13:07:46 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 13:28:58 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 13:37:19 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 13:57:53 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 14:08:14 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 14:19:02 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 14:27:54 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 14:39:11 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 14:48:46 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 14:59:23 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 15:09:52 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 15:19:01 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 15:28:46 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 15:39:06 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 15:48:27 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 15:59:18 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 16:08:49 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 16:17:39 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 16:28:55 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 16:39:30 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 16:58:46 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 17:08:42 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 17:19:03 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 17:29:31 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 17:37:16 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 17:47:55 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 17:58:55 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 18:08:34 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 18:18:35 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 18:28:11 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 18:38:48 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 18:47:37 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 18:58:43 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 19:10:51 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 19:17:52 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 19:37:48 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 19:48:59 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 19:58:50 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 20:06:28 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 20:18:56 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 20:27:47 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 20:37:31 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 20:48:49 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 20:57:28 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 21:09:20 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 21:18:10 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[05-Jul-2026 21:28:54 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 02:11:25 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 02:22:30 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 02:30:39 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 02:42:26 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 02:51:27 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 03:03:20 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 03:13:13 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 03:23:38 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 03:30:06 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 03:42:04 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 03:52:36 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 04:03:00 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 04:23:10 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 04:31:18 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 04:41:16 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 04:52:21 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 05:02:45 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 05:11:33 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 05:22:47 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 05:33:25 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 05:41:58 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 05:52:34 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 06:02:21 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 06:09:54 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 06:23:08 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 06:32:51 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 06:41:11 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 06:51:12 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 07:02:31 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 07:12:16 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 07:21:02 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 07:31:13 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 07:43:00 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 07:51:28 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 08:02:42 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 08:12:32 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 08:22:28 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 08:32:26 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 08:41:22 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 08:50:57 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 09:02:23 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 09:12:18 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 09:23:10 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 09:31:52 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 09:41:42 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 09:52:19 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 10:01:13 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 10:12:30 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 10:21:20 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 10:32:10 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 10:41:18 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 10:53:11 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 11:02:03 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 11:12:20 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 11:22:23 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 11:31:53 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 11:42:39 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 11:51:28 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 12:01:17 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 12:12:25 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 12:21:21 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 12:40:59 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 12:52:38 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 13:01:30 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 13:12:41 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 13:22:03 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 13:33:33 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 13:42:23 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 13:52:22 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 14:02:36 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 14:12:55 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 14:22:50 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 14:32:59 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 14:41:26 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 14:52:43 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 15:13:14 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 15:21:51 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 15:34:02 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 15:42:55 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 15:52:48 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 16:03:02 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 16:12:46 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 16:22:30 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+
+[06-Jul-2026 16:31:43 America/Bogota] Default exception handler: Your session has most likely timed out. Please check if you are logged in or go back to the previous screen and reload the page. Debug: 
+Error code: invalidsesskey
+* line 85 of /lib/sessionlib.php: core\exception\moodle_exception thrown
+* line 32 of /theme/switchdevice.php: call to require_sesskey()
+

@@ -1,0 +1,16 @@
+/**
+ * Tabs
+ */
+.nav-tabs {
+    .nav-link {
+        @include border-radius($nav-tabs-border-radius);
+
+        &.disabled {
+            font-style: normal;
+        }
+    }
+
+    .dropdown-menu {
+        @include border-radius($nav-tabs-border-radius);
+    }
+}
